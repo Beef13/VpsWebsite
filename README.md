@@ -79,8 +79,8 @@ Professional website for Victorian Pallet Supply - Melbourne's trusted pallet su
 
 ```bash
 # Clone the repository
-git clone https://github.com/Beef13/tiptracker-demo.git vps-site-04-2025
-cd vps-site-04-2025
+git clone https://github.com/Beef13/VpsWebsite.git
+cd VpsWebsite
 
 # Start local server (Python 3)
 python3 -m http.server 8000
